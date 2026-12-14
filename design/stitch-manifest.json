@@ -1,0 +1,294 @@
+{
+  "status": "approved_scoped",
+  "project": {
+    "resource": "projects/8818818675574328294",
+    "url": "https://stitch.withgoogle.com/projects/8818818675574328294",
+    "visibility": "PRIVATE"
+  },
+  "provisionalDesignSystem": {
+    "resource": "assets/d64d7a9eae154f2181454481f4d3b33f",
+    "uploadedDocument": "projects/8818818675574328294/screens/15250187845040275178",
+    "appliedToExploration": false
+  },
+  "screens": [
+    {
+      "resource": "projects/8818818675574328294/screens/61f51bf29c084bc296b4ae4ee19a952e",
+      "title": "A — Student Dashboard",
+      "width": 2560,
+      "height": 3022,
+      "screenshot": "projects/8818818675574328294/files/a3a1ea5a1580403ab48b45a5446286d6",
+      "html": "projects/8818818675574328294/files/dad94a6a5056450186482977fb20d62b",
+      "status": "not_selected"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/0d9cd2105a9f43af8342f0c2d8d01b01",
+      "title": "A — Learning Journey",
+      "width": 2560,
+      "height": 2780,
+      "screenshot": "projects/8818818675574328294/files/7233828e68534ec2a90edf53b024834e",
+      "html": "projects/8818818675574328294/files/64bb798f23b949a0b7f41cb6260e904a",
+      "status": "not_selected"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/693c821e682d4c05a549dc9b615563ad",
+      "title": "B — Student Dashboard",
+      "width": 2560,
+      "height": 3050,
+      "screenshot": "projects/8818818675574328294/files/04d8fe09854d44f48953c25506037754",
+      "html": "projects/8818818675574328294/files/2fe403b004b34d67b38a44bf434ec0b6",
+      "status": "not_selected"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/3dd6e2da7208415da1db822a03b02036",
+      "title": "B — Learning Journey",
+      "width": 2560,
+      "height": 3016,
+      "screenshot": "projects/8818818675574328294/files/f90ac13db0734d0bb7083649864dac88",
+      "html": "projects/8818818675574328294/files/fabf8ad15d8144679bc69278910ed2dc",
+      "status": "not_selected"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/089ba4340511488486ec149a76ce2338",
+      "title": "C — Student Dashboard",
+      "width": 2560,
+      "height": 3300,
+      "screenshot": "projects/8818818675574328294/files/3705352856e344e6be26f5f15cd27e45",
+      "html": "projects/8818818675574328294/files/8dde3d77a05b4868b38cc83efd3f6cb2",
+      "status": "not_selected"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/9e1366b2f56546728ddd30fc1ea21b4d",
+      "title": "C — Learning Journey",
+      "width": 2560,
+      "height": 2882,
+      "screenshot": "projects/8818818675574328294/files/7ad50ff2cc9a41b38613e060a6e5c5a8",
+      "html": "projects/8818818675574328294/files/5cac19ad856d4e4ab1e3705e800a1558",
+      "status": "not_selected"
+    },
+    {
+      "title": "D ? Jejak Akad Mobile",
+      "resource": "projects/8818818675574328294/screens/5cb01f1e1e1f4e5784ff7a3db6ca9508",
+      "width": 780,
+      "height": 1768,
+      "screenshot": "projects/8818818675574328294/files/10929676dcd242048b50227d5989cf00",
+      "html": "projects/8818818675574328294/files/3127179e2be04ee78ee05f936b3e68af",
+      "status": "reference_for_approved_blend"
+    },
+    {
+      "title": "D ? Jejak Akad Desktop",
+      "resource": "projects/8818818675574328294/screens/c5cbc5dc3ac140a396195ec3c4f74cfe",
+      "width": 2560,
+      "height": 2308,
+      "screenshot": "projects/8818818675574328294/files/6bf8b5523dc84c0297747bfaec7e892b",
+      "html": "projects/8818818675574328294/files/a2183f63355443c599a15d43d09fe8de",
+      "status": "reference_for_approved_blend"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/9f0481abc6884fc388997f4276e63c6d",
+      "title": "E ? Course Lessons",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/82f4ee896c6e4ed5bc25975841786a5f",
+      "html": "projects/8818818675574328294/files/026da3c7818f4988a404a2c7ba5c1cf2",
+      "status": "approved_scoped"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/8a69033a1ea046d8bd21b2857b8e9ec7",
+      "title": "E ? Lesson Reader",
+      "width": 2560,
+      "height": 3150,
+      "screenshot": "projects/8818818675574328294/files/dde9e1bb9d4a49a3979ebac76c5a2cd1",
+      "html": "projects/8818818675574328294/files/0884d97383d04e9f8f4a5e2469d02f31",
+      "status": "approved_scoped"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/5078890aa7404ef3962ea2baa3fe08a1",
+      "title": "F ? Course Quiz Mobile",
+      "width": 780,
+      "height": 2704,
+      "screenshot": "projects/8818818675574328294/files/b748f86542ec4699a58288a241422713",
+      "html": "projects/8818818675574328294/files/3c9ea0fc02bc4c6f8fb63fd93f4449e4",
+      "status": "pending_scoped_approval"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/d02c251c2eec46ff968764dd1ab31460",
+      "title": "F ? Quiz Feedback",
+      "width": 2560,
+      "height": 2612,
+      "screenshot": "projects/8818818675574328294/files/591dae59920d4ecc9c975d93956f99ec",
+      "html": "projects/8818818675574328294/files/7ea15fd5c8fb4313a29a6bb37333746c",
+      "status": "pending_scoped_approval"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/e42cf9da99834459bd6a269c09dee07c",
+      "title": "F ? Course Quiz Desktop",
+      "width": 2560,
+      "height": 2540,
+      "screenshot": "projects/8818818675574328294/files/d4e1defa82034d04a5777d687aea9ec0",
+      "html": "projects/8818818675574328294/files/83e3ef10419c421ea23f7f7bc6d17a2f",
+      "status": "pending_scoped_approval"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/c66ec5c9cbcc4026a440b8ec8d2b7cd3",
+      "title": "F2 ? Quiz Focus Mobile",
+      "width": 780,
+      "height": 1768,
+      "screenshot": "projects/8818818675574328294/files/6f54cd28847946a1911a1f2654f8ef48",
+      "html": "projects/8818818675574328294/files/a675fb30a6124267a5e4860139aeac0d",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/dd4a8a32e648419c856613f215a82bc2",
+      "title": "F2 ? Quiz Focus Desktop",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/9d2d8193b8fd4a8dade01dfb611667dd",
+      "html": "projects/8818818675574328294/files/07c14bfd6d4b453ba786a23faa4036f7",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/a7594eb8eb034084b2550fa208e7d738",
+      "title": "F2 ? Quiz Debrief",
+      "width": 2560,
+      "height": 2332,
+      "screenshot": "projects/8818818675574328294/files/418edde20e974e0ead3d681b8a95378f",
+      "html": "projects/8818818675574328294/files/97ab43989fdc45beb3bbaf760e06f07c",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/2539e0da1ccb4f36ba62cf8b504954ad",
+      "title": "G — Tutor & Margin Citation",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/386b73887cd14b41bc0bf180a3d28ef9",
+      "html": "projects/8818818675574328294/files/64387954d18742cda673572798449731",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/ca75674e41c046f5856d2eaace1ebb35",
+      "title": "G — Mobile Source Detail",
+      "width": 780,
+      "height": 1768,
+      "screenshot": "projects/8818818675574328294/files/e060769002bf418da3dc4ed170e84e5c",
+      "html": "projects/8818818675574328294/files/e00703f3b9504d25b6feff5ad3da63f4",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/f3e383a229e740e5ab8867f9fbad08a4",
+      "title": "G — Insufficient Evidence",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/57fde455a3e7406881b332c50a48d23b",
+      "html": "projects/8818818675574328294/files/750bc5e9442947519fdc90284586d197",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/946299bca5144a3a957dcf81b6fc64f2",
+      "title": "H — Research Index",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/c43120ef9394484a84074626380bf110",
+      "html": "projects/8818818675574328294/files/0bed9ab675424e6ead34f3543a6b5b38",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/1981716f95f0408d936743045647bd87",
+      "title": "H — Research Source Mobile",
+      "width": 780,
+      "height": 2032,
+      "screenshot": "projects/8818818675574328294/files/baabeb0dcc5443c4b8fea7582a89bd84",
+      "html": "projects/8818818675574328294/files/ee9644f63792492fbfe41cc4bf95eacb",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/25027ceb5c924de99c8238bc37c0b82a",
+      "title": "I — Cek Kompetensi",
+      "width": 780,
+      "height": 1768,
+      "screenshot": "projects/8818818675574328294/files/04e3d36975ea4793ad0857ea7758fe79",
+      "html": "projects/8818818675574328294/files/b25dfc4247aa44c2849c6f5c80016b6e",
+      "status": "approved_implemented"
+    },
+    {
+      "resource": "projects/8818818675574328294/screens/9d5b1d52084d49bfb4b350a35f88c1cb",
+      "title": "I — Bukti Kompetensi",
+      "width": 2560,
+      "height": 2048,
+      "screenshot": "projects/8818818675574328294/files/9ef4ec8a7d9540b09a95b1de25d6f3bd",
+      "html": "projects/8818818675574328294/files/d8a1251807e3461098ab0d1978bed3f5",
+      "status": "approved_implemented"
+    }
+  ],
+  "approval": {
+    "scope": "Learning Path only",
+    "direction": "D winding trail; C contextual study panel",
+    "source": "Owner authorized this blend and frontend implementation in the project conversation."
+  },
+  "reviewDirection": "C + D ? Jejak Akad with contextual study panel",
+  "pendingReviews": [],
+  "scopedApprovals": [
+    {
+      "id": "course-lessons-e",
+      "scope": [
+        "Course Lessons",
+        "Lesson Reader"
+      ],
+      "resources": [
+        "projects/8818818675574328294/screens/9f0481abc6884fc388997f4276e63c6d",
+        "projects/8818818675574328294/screens/8a69033a1ea046d8bd21b2857b8e9ec7"
+      ],
+      "source": "Owner authorized continuing after review in this project conversation."
+    },
+    {
+      "id": "course-quiz-f2",
+      "scope": [
+        "Quiz Focus",
+        "Quiz Debrief"
+      ],
+      "resources": [
+        "projects/8818818675574328294/screens/c66ec5c9cbcc4026a440b8ec8d2b7cd3",
+        "projects/8818818675574328294/screens/dd4a8a32e648419c856613f215a82bc2",
+        "projects/8818818675574328294/screens/a7594eb8eb034084b2550fa208e7d738"
+      ],
+      "source": "Owner approved Ruang Uji F2 in the project conversation."
+    },
+    {
+      "id": "course-tutor-g",
+      "scope": [
+        "AI Tutor",
+        "Citation Detail",
+        "Insufficient Evidence"
+      ],
+      "resources": [
+        "projects/8818818675574328294/screens/2539e0da1ccb4f36ba62cf8b504954ad",
+        "projects/8818818675574328294/screens/ca75674e41c046f5856d2eaace1ebb35",
+        "projects/8818818675574328294/screens/f3e383a229e740e5ab8867f9fbad08a4"
+      ],
+      "source": "Owner approved the Tutor design and requested implementation in the project conversation."
+    },
+    {
+      "id": "course-research-h",
+      "scope": [
+        "Research Explorer",
+        "Research Source Detail"
+      ],
+      "resources": [
+        "projects/8818818675574328294/screens/946299bca5144a3a957dcf81b6fc64f2",
+        "projects/8818818675574328294/screens/1981716f95f0408d936743045647bd87"
+      ],
+      "source": "Owner approved Research Explorer H and requested implementation."
+    },
+    {
+      "id": "course-competency-i",
+      "scope": [
+        "Cek Kompetensi",
+        "Bukti Kompetensi"
+      ],
+      "resources": [
+        "projects/8818818675574328294/screens/25027ceb5c924de99c8238bc37c0b82a",
+        "projects/8818818675574328294/screens/9d5b1d52084d49bfb4b350a35f88c1cb"
+      ],
+      "source": "Owner approved Cek Kompetensi and Bukti Kompetensi for implementation."
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "status": "approved_scoped",
+  "file": "https://www.figma.com/design/BsXmnBl4HajjWg715VW3LI",
+  "revision": "2432228026961151627",
+  "frames": [
+    {
+      "id": "S01",
+      "priority": "P0",
+      "name": "Landing",
+      "status": "approved",
+      "nodeId": "2:22",
+      "variants": [
+        {
+          "nodeId": "2:22",
+          "name": "S01 / Landing / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:147",
+          "name": "S01 / Landing / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:272",
+          "name": "S01 / Landing / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:397",
+          "name": "S01 / Landing / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:522",
+          "name": "S01 / Landing / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:647",
+          "name": "S01 / Landing / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:772",
+          "name": "S01 / Landing / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:897",
+          "name": "S01 / Landing / 390 / Dark",
+          "width": 390
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "priority": "P0",
+      "name": "Login and registration",
+      "status": "approved",
+      "nodeId": "2:38",
+      "variants": [
+        {
+          "nodeId": "2:38",
+          "name": "S02 / Daftar / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:61",
+          "name": "S02 / Masuk / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:163",
+          "name": "S02 / Daftar / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:186",
+          "name": "S02 / Masuk / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:288",
+          "name": "S02 / Daftar / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:311",
+          "name": "S02 / Masuk / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:413",
+          "name": "S02 / Daftar / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:436",
+          "name": "S02 / Masuk / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:538",
+          "name": "S02 / Daftar / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:561",
+          "name": "S02 / Masuk / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:663",
+          "name": "S02 / Daftar / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:686",
+          "name": "S02 / Masuk / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:788",
+          "name": "S02 / Daftar / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:811",
+          "name": "S02 / Masuk / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:913",
+          "name": "S02 / Daftar / 390 / Dark",
+          "width": 390
+        },
+        {
+          "nodeId": "2:936",
+          "name": "S02 / Masuk / 390 / Dark",
+          "width": 390
+        },
+        {
+          "nodeId": "3:180",
+          "name": "S02 / Daftar / 1440 / Light / Validation error",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:205",
+          "name": "S02 / Masuk / 1440 / Light / Validation error",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:267",
+          "name": "S02 / Daftar / 1440 / Dark / Validation error",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:292",
+          "name": "S02 / Masuk / 1440 / Dark / Validation error",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:356",
+          "name": "S02 / Daftar / 390 / Light / Validation error",
+          "width": 390
+        },
+        {
+          "nodeId": "3:381",
+          "name": "S02 / Masuk / 390 / Light / Validation error",
+          "width": 390
+        },
+        {
+          "nodeId": "3:441",
+          "name": "S02 / Daftar / 390 / Dark / Validation error",
+          "width": 390
+        },
+        {
+          "nodeId": "3:466",
+          "name": "S02 / Masuk / 390 / Dark / Validation error",
+          "width": 390
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "priority": "P0",
+      "name": "Student onboarding",
+      "status": "approved",
+      "nodeId": "2:80",
+      "variants": [
+        {
+          "nodeId": "2:80",
+          "name": "S03 / Onboarding / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:205",
+          "name": "S03 / Onboarding / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:330",
+          "name": "S03 / Onboarding / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:455",
+          "name": "S03 / Onboarding / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:580",
+          "name": "S03 / Onboarding / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:705",
+          "name": "S03 / Onboarding / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:830",
+          "name": "S03 / Onboarding / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:955",
+          "name": "S03 / Onboarding / 390 / Dark",
+          "width": 390
+        },
+        {
+          "nodeId": "3:226",
+          "name": "S03 / Onboarding / 1440 / Light / No enrollment",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:313",
+          "name": "S03 / Onboarding / 1440 / Dark / No enrollment",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:402",
+          "name": "S03 / Onboarding / 390 / Light / No enrollment",
+          "width": 390
+        },
+        {
+          "nodeId": "3:487",
+          "name": "S03 / Onboarding / 390 / Dark / No enrollment",
+          "width": 390
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "priority": "P0",
+      "name": "Diagnostic assessment",
+      "status": "approved",
+      "nodeId": "2:95",
+      "variants": [
+        {
+          "nodeId": "2:95",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:220",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:345",
+          "name": "S04 / Diagnostic Assessment / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:470",
+          "name": "S04 / Diagnostic Assessment / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:595",
+          "name": "S04 / Diagnostic Assessment / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:720",
+          "name": "S04 / Diagnostic Assessment / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:845",
+          "name": "S04 / Diagnostic Assessment / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:970",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark",
+          "width": 390
+        },
+        {
+          "nodeId": "3:243",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Submit failed",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:330",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Submit failed",
+          "width": 1440
+        },
+        {
+          "nodeId": "3:419",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Submit failed",
+          "width": 390
+        },
+        {
+          "nodeId": "3:504",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Submit failed",
+          "width": 390
+        },
+        {
+          "nodeId": "7:250",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Jawaban A",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:273",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Jawaban B",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:296",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Jawaban C",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:319",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Feedback benar",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:342",
+          "name": "S04 / Diagnostic Assessment / 1440 / Light / Feedback tinjau kembali",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:432",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Jawaban A",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:455",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Jawaban B",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:478",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Jawaban C",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:501",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Feedback benar",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:524",
+          "name": "S04 / Diagnostic Assessment / 1440 / Dark / Feedback tinjau kembali",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:614",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Jawaban A",
+          "width": 390
+        },
+        {
+          "nodeId": "7:634",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Jawaban B",
+          "width": 390
+        },
+        {
+          "nodeId": "7:654",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Jawaban C",
+          "width": 390
+        },
+        {
+          "nodeId": "7:674",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Feedback benar",
+          "width": 390
+        },
+        {
+          "nodeId": "7:694",
+          "name": "S04 / Diagnostic Assessment / 390 / Light / Feedback tinjau kembali",
+          "width": 390
+        },
+        {
+          "nodeId": "7:775",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Jawaban A",
+          "width": 390
+        },
+        {
+          "nodeId": "7:795",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Jawaban B",
+          "width": 390
+        },
+        {
+          "nodeId": "7:815",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Jawaban C",
+          "width": 390
+        },
+        {
+          "nodeId": "7:835",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Feedback benar",
+          "width": 390
+        },
+        {
+          "nodeId": "7:855",
+          "name": "S04 / Diagnostic Assessment / 390 / Dark / Feedback tinjau kembali",
+          "width": 390
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "priority": "P0",
+      "name": "Student dashboard",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S06",
+      "priority": "P0",
+      "name": "Learning Path",
+      "status": "approved",
+      "nodeId": "2:115",
+      "variants": [
+        {
+          "nodeId": "2:115",
+          "name": "S06 / Learning Path / 1440 / Light",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:240",
+          "name": "S06 / Learning Path / 1440 / Dark",
+          "width": 1440
+        },
+        {
+          "nodeId": "2:365",
+          "name": "S06 / Learning Path / 1280 / Light",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:490",
+          "name": "S06 / Learning Path / 1280 / Dark",
+          "width": 1280
+        },
+        {
+          "nodeId": "2:615",
+          "name": "S06 / Learning Path / 768 / Light",
+          "width": 768
+        },
+        {
+          "nodeId": "2:740",
+          "name": "S06 / Learning Path / 768 / Dark",
+          "width": 768
+        },
+        {
+          "nodeId": "2:865",
+          "name": "S06 / Learning Path / 390 / Light",
+          "width": 390
+        },
+        {
+          "nodeId": "2:990",
+          "name": "S06 / Learning Path / 390 / Dark",
+          "width": 390
+        },
+        {
+          "nodeId": "7:365",
+          "name": "S06 / Learning Path / 1440 / Light / Contoh akad",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:387",
+          "name": "S06 / Learning Path / 1440 / Light / Contoh akad terbuka",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:547",
+          "name": "S06 / Learning Path / 1440 / Dark / Contoh akad",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:569",
+          "name": "S06 / Learning Path / 1440 / Dark / Contoh akad terbuka",
+          "width": 1440
+        },
+        {
+          "nodeId": "7:714",
+          "name": "S06 / Learning Path / 390 / Light / Contoh akad",
+          "width": 390
+        },
+        {
+          "nodeId": "7:733",
+          "name": "S06 / Learning Path / 390 / Light / Contoh akad terbuka",
+          "width": 390
+        },
+        {
+          "nodeId": "7:875",
+          "name": "S06 / Learning Path / 390 / Dark / Contoh akad",
+          "width": 390
+        },
+        {
+          "nodeId": "7:894",
+          "name": "S06 / Learning Path / 390 / Dark / Contoh akad terbuka",
+          "width": 390
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "priority": "P0",
+      "name": "Course detail",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S08",
+      "priority": "P0",
+      "name": "Academic lesson reader",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S09",
+      "priority": "P0",
+      "name": "AI Tutor",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S10",
+      "priority": "P0",
+      "name": "AI citation and source panel",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S11",
+      "priority": "P0",
+      "name": "Research Explorer",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S12",
+      "priority": "P0",
+      "name": "Quiz and assessment",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S13",
+      "priority": "P0",
+      "name": "Competency analytics",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S14",
+      "priority": "P0",
+      "name": "Lecturer dashboard",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S15",
+      "priority": "P0",
+      "name": "Knowledge management",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S16",
+      "priority": "P0",
+      "name": "AI provider settings",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S17",
+      "priority": "P1",
+      "name": "Knowledge Graph Explorer",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S18",
+      "priority": "P1",
+      "name": "Journal Reader",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S19",
+      "priority": "P1",
+      "name": "Research comparison",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S20",
+      "priority": "P1",
+      "name": "Case Study Laboratory",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S21",
+      "priority": "P1",
+      "name": "Student monitoring",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S22",
+      "priority": "P1",
+      "name": "Academic Notebook",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S23",
+      "priority": "P1",
+      "name": "Research timeline",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "id": "S24",
+      "priority": "P1",
+      "name": "Advanced academic administration",
+      "status": "pending",
+      "nodeId": null
+    }
+  ],
+  "components": [
+    {
+      "name": "Button",
+      "status": "pending_review",
+      "nodeId": "2:16"
+    },
+    {
+      "name": "Input",
+      "status": "pending_review",
+      "nodeId": "2:20"
+    },
+    {
+      "name": "Navigation",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Sidebar",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Mobile navigation",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Dialog",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Dropdown",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Academic card",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Research result",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Citation",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "AI chat",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Learning progress",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Mastery",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Quiz",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Data table",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Chart",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Skeleton",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Empty state",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Error state",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Notification",
+      "status": "pending",
+      "nodeId": null
+    },
+    {
+      "name": "Arabic content",
+      "status": "pending",
+      "nodeId": null
+    }
+  ],
+  "prototype": {
+    "entryNodeId": "2:22",
+    "url": "https://www.figma.com/design/BsXmnBl4HajjWg715VW3LI?node-id=2-22",
+    "scope": "Review 01",
+    "status": "pending_review"
+  },
+  "approval": {
+    "review": "Review 01",
+    "revision": "2432228026961151627",
+    "scope": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S06"
+    ],
+    "approvedBy": "project owner",
+    "evidence": "User authorized moving to the next phase in this project conversation."
+  }
+}

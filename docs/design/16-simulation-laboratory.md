@@ -1,0 +1,3 @@
+# Islamic Economics simulation
+
+Start with a Murabahah teaching scenario: change purchase price, disclosed margin and installment count; computed selling price equals price plus disclosed margin, with an illustrative installment schedule and explicit rounding. Compare ownership/sequence scenarios without claiming that a financial calculation constitutes religious or legal compliance. Provide editable numeric fields alongside sliders, a textual transaction sequence, comparison table, references and assumptions. Academic review required before public use. Extend with Mudharabah, Musyarakah, Ijarah, zakat distribution, investing, wallets, PayLater, cryptocurrency and fintech as separately reviewed content.

@@ -1,0 +1,8 @@
+# M01 — Implementation gap analysis
+
+- **Baseline:** PHP/Laravel modular monolith and Vue/TypeScript frontend; 21 tests / 293 assertions and production frontend build passed before changes. This workspace does not contain accessible Git metadata, so working-tree provenance was not verified. No staging or production deployed in this work.
+- **Adaptive:** versioned BKT evidence and recommendation APIs verified in tests; return navigation previously tested with mocked responses. No complete live synthetic two-student plus lecturer/researcher scenario. Parameter administration, calibration and research-grade evaluation remain open.
+- **Knowledge:** course-scoped visibility, staged publication, manual withdrawal, exact extracts, reviewed Indonesian text and optional labeled machine translation exist. Legacy source tiers can be null; do not infer them from titles. The M02 category fields describe evidence context, not universal authority rankings.
+- **Governance risks:** CLI reviewer identity is operator-supplied text rather than authenticated academic identity. Withdrawal blocks new retrieval and currently prevents citation detail from resolving; historical withdrawal notices remain an M03 requirement. Public accessibility does not establish redistribution rights.
+- **Tutor limitations:** native lexical retrieval is bounded and cannot adjudicate conflicting interpretations. No generative provider was added. External discovery is not equivalent to approved publication.
+- **Next:** review the candidate corpus and prepare the Stitch hierarchy scope. Then implement authenticated academic review, withdrawal provenance and tests. Lecturer authoring, curriculum approval, analytics, research exports and deployment stay in later milestones.

@@ -1,0 +1,67 @@
+﻿<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang Uji · Muamalah AI</title>
+<style>
+:root{color-scheme:light dark;--paper:#f8f7f2;--ink:#18232d;--muted:#465560;--rule:#bdc9c0;--action:#103f37;--on:#fff;--sage:#ddece5}
+@media(prefers-color-scheme:dark){:root{--paper:#111a1b;--ink:#f8f7f2;--muted:#b9c8c6;--rule:#526762;--action:#a0decd;--on:#102722;--sage:#214a40}}
+*{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}
+header{border-bottom:1px solid var(--rule)} .bar,main{max-width:1040px;margin:auto;padding-inline:24px}
+.bar{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.bar strong{font:700 1.2rem Georgia,serif}.bar span,.muted{color:var(--muted);font-size:.875rem}
+main{padding-block:clamp(26px,7vw,80px);display:grid;grid-template-columns:minmax(0,620px) minmax(0,210px);gap:clamp(24px,7vw,90px)}
+aside{align-self:start;border-block-start:1px solid var(--rule);padding-top:12px;color:var(--muted)}
+aside strong{color:var(--ink)} aside p{margin-block:8px 0}
+h1{font:400 clamp(1.9rem,5vw,3.15rem)/1.12 Georgia,serif;margin:0 0 26px;letter-spacing:-.032em}
+.progress{display:flex;align-items:center;gap:12px;margin:0 0 16px;color:var(--muted);font-size:.875rem}
+.tile{width:11px;height:11px;transform:rotate(45deg);border:1px solid var(--action);border-radius:2px}
+.tile.active{background:var(--action)} .tile.done{background:var(--sage)}
+fieldset{padding:0;margin:0;border:0;min-width:0}legend{padding:0}
+.choice{display:flex;gap:12px;align-items:center;min-height:56px;padding:9px 10px;border-block-start:1px solid var(--rule);cursor:pointer;transition:background-color 160ms}
+.choice:last-child{border-block-end:1px solid var(--rule)}
+.choice:has(:checked){background:var(--sage)}.choice input{accent-color:var(--action);inline-size:18px;block-size:18px}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:24px}
+button{font:inherit;font-weight:650;color:var(--action);background:transparent;border:0;padding:9px 12px;min-height:44px;cursor:pointer}
+button.primary{color:var(--on);background:var(--action);border-radius:7px;padding-inline:18px}
+button:disabled{opacity:.5;cursor:default} :focus-visible{outline:2px solid var(--action);outline-offset:4px}
+.feedback{padding:14px 0;border-block-start:1px solid var(--rule)} .feedback strong{color:var(--action)} .feedback p{margin:6px 0}
+.stage{animation:enter 180ms ease-out both}@keyframes enter{from{opacity:0;transform:translateY(5px)}}
+@media(max-width:720px){main{grid-template-columns:1fr;gap:28px}.bar,main{padding-inline:20px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="bar"><strong>Muamalah AI</strong><span>Prototipe desain · tidak disimpan</span></div></header>
+<main>
+  <section id="quiz" aria-label="Ruang Uji"></section>
+  <aside><strong>Mengenali unsur akad</strong><p>Latihan menggunakan contoh pemesanan buku. Hasil simulasi bukan nilai atau penguasaan materi.</p></aside>
+</main>
+<script>
+const questions = [
+  { text:'Dalam contoh pemesanan buku, apa yang belum disepakati?', choices:['Judul buku','Harga buku','Waktu pengambilan'], key:2, why:'Judul dan harga sudah jelas. Waktu pengambilan masih perlu disepakati.' },
+  { text:'Pertanyaan mana yang membantu Rani memperjelas pesanan?', choices:['Kapan buku dapat saya ambil?','Apa warna meja toko?','Siapa pelanggan sebelumnya?'], key:0, why:'Pertanyaan tentang waktu pengambilan langsung membahas ketentuan yang belum jelas.' }
+]
+const root = document.querySelector('#quiz')
+let step = 0
+let answers = []
+function render(focus = false) {
+  if (step === questions.length) {
+    const correct = questions.map((q,i) => answers[i] === q.key)
+    root.innerHTML = '<div class="stage"><p class="muted">Hasil latihan</p><h1 tabindex="-1">'+correct.filter(Boolean).length+' dari '+questions.length+' tepat</h1>'+questions.map((q,i) => '<div class="feedback"><strong>'+(correct[i]?'Tepat':'Perlu ditinjau')+'</strong><p>'+q.text+'</p><p class="muted">'+q.why+'</p></div>').join('')+'<button class="primary" id="retry">Coba lagi</button></div>'
+    root.querySelector('#retry').onclick = () => { step=0; answers=[]; render(true) }
+  } else {
+    const q=questions[step]
+    root.innerHTML='<div class="stage"><p class="progress"><span class="tile '+(step===0?'active':'done')+'" aria-hidden="true"></span><span class="tile '+(step===1?'active':'')+'" aria-hidden="true"></span>Soal '+(step+1)+' dari '+questions.length+'</p><form><fieldset><legend><h1 tabindex="-1">'+q.text+'</h1></legend>'+q.choices.map((choice,i)=>'<label class="choice"><input type="radio" name="answer" value="'+i+'"'+(answers[step]===i?' checked':'')+'><span>'+choice+'</span></label>').join('')+'</fieldset><div class="actions"><button type="button" id="back"'+(step===0?' disabled':'')+'>Kembali</button><button class="primary" id="next"'+(answers[step]===undefined?' disabled':'')+'>'+(step===questions.length-1?'Periksa jawaban':'Lanjutkan')+'</button></div></form></div>'
+    const next=root.querySelector('#next')
+    root.querySelector('form').onchange = e => { answers[step]=Number(e.target.value); next.disabled=false }
+    root.querySelector('form').onsubmit = e => { e.preventDefault(); if(answers[step]!==undefined){step++;render(true)} }
+    root.querySelector('#back').onclick = () => { if(step>0){step--;render(true)} }
+  }
+  if(focus) root.querySelector('h1').focus()
+}
+render()
+</script>
+</body>
+</html>

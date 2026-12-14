@@ -1,0 +1,3 @@
+# Owner approval gate
+
+Batch 1: A/B/C did not match owner intent. Review the new [Jejak Akad path-only direction](22-jejak-akad-review.md); agree on progression and visual identity before generating connected screens. Then lock DESIGN.md and approve scoped screen/interaction revisions per batch before production Vue changes. Review original identity, active learning, academic credibility, edge states, responsive behavior, accessible focus/RTL/reduced motion, ethical rewards, reusability, performance and fit with real APIs. Record approver, date, exact project/screens or revision, scope and exceptions. Existing Review 01 approval is historical and does not approve the Stitch redesign.

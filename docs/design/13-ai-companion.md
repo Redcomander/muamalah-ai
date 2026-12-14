@@ -1,0 +1,3 @@
+# Hikmah AI companion
+
+Explore three original concepts after first approval: a geometric intelligence emblem (preferred for restraint), a floating study book, and a minimal abstract study entity. Use small original vector assets with optional motion. Model idle, greeting, thinking, reading sources, researching, explaining, hinting, Socratic questioning, encouragement, celebration, insufficiency and offline states. Use a stable textual status, controls to minimize/disable, and no implied human scholar or religious authority. Distinguish native, local LLM and fallback responses. No production assets are approved in Batch 1.

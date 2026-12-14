@@ -1,0 +1,3 @@
+# D ? Jejak Akad
+
+Produce desktop and mobile Learning Path views only. See [review brief](../../docs/design/22-jejak-akad-review.md). Use a narrow winding trail with a continuous route line behind six small rounded-diamond stations; active station is larger with an anchored action, top header remains minimal, no dashboard/sidebar or large rectangular cards. Two completed, one current, one practice and two locked stations. Use synthetic preview states only, no quotes or learner metrics. Explore original ceramic tile iconography with emerald, ivory, sage and restrained brass. Mobile callout sits inline without covering the trail.

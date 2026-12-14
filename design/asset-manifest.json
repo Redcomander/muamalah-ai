@@ -1,0 +1,23 @@
+{
+  "status": "draft",
+  "approvedAssets": [],
+  "planned": [
+    {
+      "id": "geometric-ornament",
+      "type": "original SVG"
+    },
+    {
+      "id": "hikmah-concepts",
+      "type": "original SVG"
+    },
+    {
+      "id": "font-families",
+      "names": [
+        "Plus Jakarta Sans",
+        "Lora",
+        "Noto Naskh Arabic"
+      ],
+      "scope": "Verify redistribution and license before handoff"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "status": "proposed",
+  "components": [
+    {
+      "vue": "LearningNode",
+      "alternative": "Accessible list",
+      "dataSource": "Adaptive Learning API"
+    },
+    {
+      "vue": "EvidencePanel",
+      "states": [
+        "loading",
+        "metadataOnly",
+        "abstractOnly",
+        "fullText",
+        "withdrawn"
+      ],
+      "dataSource": "Citation API"
+    },
+    {
+      "vue": "AssessmentActivity",
+      "states": [
+        "unanswered",
+        "pending",
+        "correct",
+        "incorrect",
+        "error"
+      ],
+      "dataSource": "Assessment API"
+    },
+    {
+      "vue": "CompanionStatus",
+      "states": [
+        "idle",
+        "working",
+        "offline",
+        "insufficientEvidence"
+      ],
+      "dataSource": "Tutor API"
+    }
+  ]
+}

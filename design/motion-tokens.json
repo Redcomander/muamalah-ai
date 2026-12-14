@@ -1,0 +1,35 @@
+{
+  "status": "provisional",
+  "durationMs": {
+    "feedback": [
+      80,
+      120
+    ],
+    "micro": [
+      150,
+      200
+    ],
+    "component": [
+      200,
+      300
+    ],
+    "page": [
+      250,
+      350
+    ],
+    "unlock": [
+      350,
+      500
+    ],
+    "progress": [
+      400,
+      700
+    ],
+    "celebration": [
+      600,
+      1000
+    ],
+    "reduced": 0
+  },
+  "defaultEasing": "ease-out"
+}

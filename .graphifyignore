@@ -1,0 +1,14 @@
+.env*
+**/*.pem
+**/*.key
+**/private/
+**/imports/
+**/storage/
+**/vendor/
+**/node_modules/
+**/dist/
+**/build/
+**/graphify-out/
+**/student-data/
+**/*.docx
+**/*.pdf
